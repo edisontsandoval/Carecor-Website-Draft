@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-04T14:04-05:00",
- "count": 30,
+ "checked": "2026-12-04T15:57-05:00",
+ "count": 29,
  "jobs": [
   {
    "id": "f3ba59a7-0318-4aa7-9a9a-c07a7b308690",
@@ -532,47 +532,6 @@
     ]
    ],
    "b": "Carecor is looking for dedicated and compassionate Personal Support Workers to join our amazing team working in the Oshawa Transitional Care Units We’re ready when you are! \n\nUnder the direction of facility nursing staff, you will perform floor and observational care duties - helping to create an environment that promotes optimal physical, social, and emotional well-being for patients. For each assignment, you will b"
-  },
-  {
-   "id": "864973f1-8138-4e52-ac40-8afd7cbab02e",
-   "t": "Corporate Travel Consultant",
-   "req": "CORPO003041",
-   "ft": true,
-   "cat": "Administrative",
-   "d": "2026-07-27",
-   "loc": [
-    [
-     "Vancouver",
-     "BC",
-     49.262,
-     -123.113
-    ],
-    [
-     "Langley",
-     "BC",
-     49.104,
-     -122.657
-    ],
-    [
-     "Victoria",
-     "BC",
-     48.428,
-     -123.366
-    ],
-    [
-     "Abbotsford",
-     "BC",
-     49.055,
-     -122.328
-    ],
-    [
-     "Mission",
-     "BC",
-     49.134,
-     -122.311
-    ]
-   ],
-   "b": "The Corporate Travel Consultant plays a key role on the Northern Staffing team by managing all aspects of travel logistics for nurses, paramedics, and social workers departing and/or returning from travel assignments across Canada. This includes booking flights, accommodations, and ground transportation with efficiency and attention to detail. The Consultant also serves as a point of contact for resolving travel-rela"
   },
   {
    "id": "636b6f84-3b87-48ee-a60a-8022bf519340",
