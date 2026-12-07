@@ -1,7 +1,92 @@
 {
- "checked": "2026-12-06T18:25-05:00",
- "count": 29,
+ "checked": "2026-12-07T18:50-05:00",
+ "count": 32,
  "jobs": [
+  {
+   "id": "4ce0dd69-835a-4a5c-b871-f6f7003e7c01",
+   "t": "Travel Nurse - Mental Health LPN",
+   "req": "TRAVE003471",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Summerside",
+     "PE",
+     46.393,
+     -63.79
+    ]
+   ],
+   "b": "Carecor is looking for dedicated and compassionate Licensed Practical Nurses (LPNs) who are interested in travel opportunities across PEI. Join our team and bring your clinical experience to remote hospitals and healthcare facilities, where you can make a meaningful difference in the lives of patients and communities while gaining valuable experience in diverse healthcare settings. \n\nYou will provide care according t"
+  },
+  {
+   "id": "6b1c3958-ea40-4af8-a261-40701e363fe5",
+   "t": "Travel Nurse - Emergency Department",
+   "req": "TRAVE003470",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Alberton",
+     "PE",
+     46.814,
+     -64.067
+    ]
+   ],
+   "b": "Carecor is looking for dedicated and compassionate Registered Nurses (RNs) who are interested in travel opportunities across PEI. Join our team and bring your clinical experience to remote hospitals and healthcare facilities, where you can make a meaningful difference in the lives of patients and communities while gaining valuable experience in diverse healthcare settings. \n\nYou will provide care according to the Pri"
+  },
+  {
+   "id": "eb302df8-ec1d-411d-9c1f-90cdda73dea8",
+   "t": "Travel Nurse - Emergency Department",
+   "req": "TRAVE003469",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Summerside",
+     "PE",
+     46.393,
+     -63.79
+    ]
+   ],
+   "b": "Carecor is looking for dedicated and compassionate Registered Nurses (RNs) who are interested in travel opportunities across PEI. Join our team and bring your clinical experience to remote hospitals and healthcare facilities, where you can make a meaningful difference in the lives of patients and communities while gaining valuable experience in diverse healthcare settings. \n\nYou will provide care according to the Pri"
+  },
+  {
+   "id": "a5badb74-fa4a-46e7-9809-c11125f8203d",
+   "t": "Community Nurse",
+   "req": "COMMU003468",
+   "ft": false,
+   "cat": "Nurse",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Pembroke",
+     "ON",
+     45.827,
+     -77.112
+    ]
+   ],
+   "b": "Carecor Health Services is seeking experienced and compassionate Registered Practical Nurses (RPNs) and Licensed Practical Nurses (LPNs) to join our growing Community Nursing team. This role is ideal for nurses who are passionate about delivering specialized care in the community and building meaningful relationships with clients and their families."
+  },
+  {
+   "id": "8d8c3e75-b91b-4174-9998-4d67356294f4",
+   "t": "Travel Nurse - ICU",
+   "req": "TRAVE003467",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Halifax",
+     "NS",
+     45.191,
+     -62.294
+    ]
+   ],
+   "b": "Carecor is looking for dedicated and compassionate Registered Nurses (RNs) who are interested in travel opportunities across Nova Scotia. Join our team and bring your clinical experience to remote hospitals and healthcare facilities, where you can make a meaningful difference in the lives of patients and communities while gaining valuable experience in diverse healthcare settings. \n\nYou will provide care according to"
+  },
   {
    "id": "f3ba59a7-0318-4aa7-9a9a-c07a7b308690",
    "t": "Travel Nurse - Medical/Surgical LPN",
@@ -230,53 +315,6 @@
    "b": "Carecor Health Services is seeking a dedicated Registered Practical Nurse (RPN) or Registered Nurse (RN) to support specialty medical clinics in long‑term care homes across the Greater Toronto Surrounding Areas. This role focuses on assisting with the administration of spasticity medications and providing high‑quality clinical and administrative support to physicians, LTC staff, and residents."
   },
   {
-   "id": "26a97a43-d654-4e50-b4ad-65b9b1c27e20",
-   "t": "Gestionnaire des opérations cliniques",
-   "req": "CLINI003383",
-   "ft": true,
-   "cat": "Administrative",
-   "d": "2026-11-09",
-   "loc": [
-    [
-     "Québec",
-     "QC",
-     46.916,
-     -71.15
-    ],
-    [
-     "Laval",
-     "QC",
-     45.561,
-     -73.681
-    ],
-    [
-     "Montréal",
-     "QC",
-     45.509,
-     -73.554
-    ],
-    [
-     "Cornwall",
-     "ON",
-     45.048,
-     -74.828
-    ],
-    [
-     "Ottawa",
-     "ON",
-     45.206,
-     -76.016
-    ],
-    [
-     "Toronto",
-     "ON",
-     43.654,
-     -79.384
-    ]
-   ],
-   "b": "Le ou la Gestionnaire des opérations cliniques, sous la direction du Directeur national ou de la Directrice nationale, est responsable de la prestation des soins et des services aux clients et veille au respect des normes de pratique internes et externes.\n\nCette personne soutient les activités de recrutement, supervise les employés administratifs et les employés sur le terrain, et coordonne, au besoin, les activités "
-  },
-  {
    "id": "a7aabddd-6e41-4dc9-a969-bde5cf86659b",
    "t": "Occupational Therapist",
    "req": "OCCUP003380",
@@ -326,53 +364,6 @@
     ]
    ],
    "b": "Carecor is seeking dedicated and compassionate Personal Support Workers (PSWs) to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment."
-  },
-  {
-   "id": "215376f9-331b-4fe5-be4e-22f66941f294",
-   "t": "Clinical Operations Manager",
-   "req": "CLINI003302",
-   "ft": true,
-   "cat": "Administrative",
-   "d": "2026-10-14",
-   "loc": [
-    [
-     "Québec",
-     "QC",
-     46.916,
-     -71.15
-    ],
-    [
-     "Laval",
-     "QC",
-     45.561,
-     -73.681
-    ],
-    [
-     "Montréal",
-     "QC",
-     45.509,
-     -73.554
-    ],
-    [
-     "Cornwall",
-     "ON",
-     45.048,
-     -74.828
-    ],
-    [
-     "Ottawa",
-     "ON",
-     45.206,
-     -76.016
-    ],
-    [
-     "Toronto",
-     "ON",
-     43.654,
-     -79.384
-    ]
-   ],
-   "b": "The Clinical Operations Manager, under the direction of the National Director, is responsible for the delivery of care and service to clients and ensures compliance with internal and external standards of practice. She or he supports recruitment activities and supervises Administrative and Field employees and coordinates clinical education and in-service activities as required. The Clinical Operations Manager, in kee"
   },
   {
    "id": "dae1041b-41d0-478e-aea1-826f26a56e1d",
