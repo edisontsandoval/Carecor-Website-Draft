@@ -1,7 +1,54 @@
 {
- "checked": "2026-12-08T21:42-05:00",
- "count": 32,
+ "checked": "2026-12-09T19:55-05:00",
+ "count": 29,
  "jobs": [
+  {
+   "id": "d84606e4-a792-4dd6-aa39-8dd6a83bbfc3",
+   "t": "Client Services Coordinator",
+   "req": "CLIEN003480",
+   "ft": true,
+   "cat": "Administrative",
+   "d": "2026-12-09",
+   "loc": [
+    [
+     "Toronto",
+     "ON",
+     43.643,
+     -79.386
+    ],
+    [
+     "Mississauga",
+     "ON",
+     43.709,
+     -79.655
+    ],
+    [
+     "Cambridge",
+     "ON",
+     43.34,
+     -80.284
+    ],
+    [
+     "Kitchener",
+     "ON",
+     43.443,
+     -80.415
+    ],
+    [
+     "Woodstock",
+     "ON",
+     43.13,
+     -80.757
+    ],
+    [
+     "Brampton",
+     "ON",
+     43.714,
+     -79.646
+    ]
+   ],
+   "b": "The Client Service Coordinator, under the direction of the Area Director or Designate, handles client care and service inquiries, schedules Field employees and vendors, maintains scheduling information and data as required."
+  },
   {
    "id": "4ce0dd69-835a-4a5c-b871-f6f7003e7c01",
    "t": "Travel Nurse - Mental Health LPN",
@@ -230,23 +277,6 @@
    "b": "Carecor is looking for dedicated and compassionate Registered Nurses (RNs) who are interested in travel opportunities across British Columbia. Join our team and bring your clinical experience to remote hospitals and healthcare facilities, where you can make a meaningful difference in the lives of patients and communities while gaining valuable experience in diverse healthcare settings. \n\nYou will provide care accordi"
   },
   {
-   "id": "ae09093f-cf46-4495-8ff0-d530f785f278",
-   "t": "Registered Practical Nurse (RPN) – Clinical Specialist",
-   "req": "REGIS003425",
-   "ft": false,
-   "cat": "Nurse",
-   "d": "2026-11-18",
-   "loc": [
-    [
-     "Sudbury",
-     "ON",
-     47.897,
-     -83.223
-    ]
-   ],
-   "b": "Carecor Health Services is seeking a dedicated Registered Practical Nurse (RPN) to support specialty medical clinics in long term care homes across Sudbury, Ontario. This role focuses on assisting with the administration of spasticity medications and providing high quality clinical and administrative support to physicians, LTC staff, and residents."
-  },
-  {
    "id": "c67865b5-7650-4f9a-aea7-e439a6b31494",
    "t": "Travel Nurse - Emergency Department",
    "req": "REGIS003424",
@@ -349,23 +379,6 @@
    "b": "Job Summary\nThe Scheduling Coordinator plays a crucial role in healthcare settings by ensuring that healthcare providers are scheduled effectively to meet the needs of clients. This involves a variety of tasks and responsibilities: Understanding Staffing Requirements, Maintaining Provider Availability Information, Matching Providers to Shifts,\nCommunicating Schedules, Handling Schedule Changes and Reporting. This rol"
   },
   {
-   "id": "dbc8f7a0-5c93-441f-ab9d-11f678be6126",
-   "t": "Personal Support Worker - Sarnia, ON (North)",
-   "req": "PERSO003334",
-   "ft": false,
-   "cat": "Support Worker",
-   "d": "2026-10-28",
-   "loc": [
-    [
-     "Sarnia",
-     "ON",
-     42.891,
-     -82.381
-    ]
-   ],
-   "b": "Carecor is seeking dedicated and compassionate Personal Support Workers (PSWs) to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment."
-  },
-  {
    "id": "dae1041b-41d0-478e-aea1-826f26a56e1d",
    "t": "Community Personal Support Worker",
    "req": "COMMU003299",
@@ -380,7 +393,7 @@
      -75.358
     ]
    ],
-   "b": "Carecor is seeking dedicated and compassionate Personal Support Workers to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment."
+   "b": "Carecor is seeking dedicated and compassionate Personal Support Workers to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment.\n\n* This posting is intended to build a pool of qualified candidates for anticipated future openings."
   },
   {
    "id": "cad2f8f1-32e1-4d25-acd9-856a99a846ba",
@@ -403,7 +416,7 @@
      -74.573
     ]
    ],
-   "b": "Carecor is seeking dedicated and compassionate Personal Support Workers to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment."
+   "b": "Carecor is seeking dedicated and compassionate Personal Support Workers to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment.\n\n* This posting is intended to build a pool of qualified candidates for anticipated future openings."
   },
   {
    "id": "098be774-87d7-4da3-bb87-191794e4ee47",
@@ -420,7 +433,7 @@
      -74.715
     ]
    ],
-   "b": "Carecor is seeking dedicated and compassionate Personal Support Workers to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment."
+   "b": "Carecor is seeking dedicated and compassionate Personal Support Workers to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment.\n\n* This posting is intended to build a pool of qualified candidates for anticipated future openings."
   },
   {
    "id": "8dc59e63-2303-4ca3-8d25-73b701a44ac5",
@@ -438,23 +451,6 @@
     ]
    ],
    "b": "Carecor is looking for dedicated and compassionate Registered Nurses (medical/surgical) to join our amazing team working in the Halifax Regional Municipality and surrounding area hospitals. We’re ready when you are! \n \nUnder the direction of the facility charge nurse or registered nurse, you will provide care according to the Nova Scotia College of Nursing, the Standards of Practice of Carecor, and the healthcare fac"
-  },
-  {
-   "id": "1878957a-615a-46e3-8f59-79d73f59b925",
-   "t": "Community Personal Support Worker",
-   "req": "COMMU003179",
-   "ft": false,
-   "cat": "Support Worker",
-   "d": "2026-09-14",
-   "loc": [
-    [
-     "Chatham",
-     "ON",
-     42.412,
-     -82.185
-    ]
-   ],
-   "b": "Carecor is seeking dedicated and compassionate Personal Support Workers (PSWs) to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment."
   },
   {
    "id": "d11a7b48-c23f-40f8-bd1d-456c58b69136",
@@ -489,23 +485,6 @@
     ]
    ],
    "b": "Carecor is seeking compassionate Specialty Pharma Registered Nurse specialized with infusion, injectable, and oral pharmacological treatments in home and clinic settings, working under the guidance of the Specialty Pharma Supervisor and/or Specialty Pharma Nurse Manager. This role focuses on delivering safe, high-quality, one on one care while closely monitoring patients for infusion related reactions and responding "
-  },
-  {
-   "id": "b4944e82-df39-4a69-b823-60de7b2122be",
-   "t": "Registered Nurse - ED",
-   "req": "REGIS003181",
-   "ft": false,
-   "cat": "Nurse",
-   "d": "2026-09-10",
-   "loc": [
-    [
-     "Hamilton",
-     "ON",
-     43.478,
-     -79.98
-    ]
-   ],
-   "b": "Carecor is looking for dedicated and compassionate Registered Nurses (RN) specialized in Emergency Department care to join our amazing team working in Southwestern Ontario Area hospitals. We’re ready when you are!\n\nUnder the direction of the facility charge nurse, you will provide care according to the College of Nurses of Ontario, the Standards of Practice of Carecor and the healthcare facility where assigned - help"
   },
   {
    "id": "c0602d8a-c73d-4ad1-8d01-3c33bf64e377",
