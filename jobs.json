@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-14T02:04-05:00",
- "count": 30,
+ "checked": "2026-12-15T02:40-05:00",
+ "count": 29,
  "jobs": [
   {
    "id": "0bea7c2d-d7db-4284-82cb-32f055673749",
@@ -502,23 +502,6 @@
     ]
    ],
    "b": "Carecor is seeking compassionate Specialty Pharma Registered Nurse specialized with infusion, injectable, and oral pharmacological treatments in home and clinic settings, working under the guidance of the Specialty Pharma Supervisor and/or Specialty Pharma Nurse Manager. This role focuses on delivering safe, high-quality, one on one care while closely monitoring patients for infusion related reactions and responding "
-  },
-  {
-   "id": "c0602d8a-c73d-4ad1-8d01-3c33bf64e377",
-   "t": "Personal Support Worker - TCU",
-   "req": "PERSO003050",
-   "ft": false,
-   "cat": "Support Worker",
-   "d": "2026-08-07",
-   "loc": [
-    [
-     "Oshawa",
-     "ON",
-     43.896,
-     -78.866
-    ]
-   ],
-   "b": "Carecor is looking for dedicated and compassionate Personal Support Workers to join our amazing team working in the Oshawa Transitional Care Units We’re ready when you are! \n\nUnder the direction of facility nursing staff, you will perform floor and observational care duties - helping to create an environment that promotes optimal physical, social, and emotional well-being for patients. For each assignment, you will b"
   },
   {
    "id": "636b6f84-3b87-48ee-a60a-8022bf519340",
