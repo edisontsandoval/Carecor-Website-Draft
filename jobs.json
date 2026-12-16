@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-16T14:55-05:00",
- "count": 28,
+ "checked": "2026-12-16T16:11-05:00",
+ "count": 26,
  "jobs": [
   {
    "id": "d84606e4-a792-4dd6-aa39-8dd6a83bbfc3",
@@ -292,40 +292,6 @@
     ]
    ],
    "b": "Carecor is looking for dedicated and compassionate Registered Nurses (RNs) who are interested in travel opportunities across Nova Scotia. Join our team and bring your clinical experience to remote hospitals and healthcare facilities, where you can make a meaningful difference in the lives of patients and communities while gaining valuable experience in diverse healthcare settings. \n\nYou will provide care according to"
-  },
-  {
-   "id": "71360244-02ce-473d-be25-843351fd2954",
-   "t": "Community Personal Support Worker - Norfolk, ON",
-   "req": "COMMU003420",
-   "ft": false,
-   "cat": "Support Worker",
-   "d": "2026-11-13",
-   "loc": [
-    [
-     "Norfolk County",
-     "ON",
-     42.725,
-     -80.59
-    ]
-   ],
-   "b": "Carecor is seeking dedicated and compassionate Community Personal Support Workers to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment."
-  },
-  {
-   "id": "474316e2-acca-4060-b1e0-58234a8dddc3",
-   "t": "Community Personal Support Worker - Haldimand County, ON",
-   "req": "COMMU003419",
-   "ft": false,
-   "cat": "Support Worker",
-   "d": "2026-11-13",
-   "loc": [
-    [
-     "Haldimand County",
-     "ON",
-     42.934,
-     -79.85
-    ]
-   ],
-   "b": "Carecor is seeking dedicated and compassionate Community Personal Support Workers to join our community care team. In this role, you will travel to clients’ homes to provide high quality personal care and support that empowers individuals to live safely and independently in their own environment."
   },
   {
    "id": "8018c048-a0a2-4c5f-959e-58586b4e8a83",
