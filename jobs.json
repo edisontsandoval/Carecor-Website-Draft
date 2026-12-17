@@ -1,54 +1,7 @@
 {
- "checked": "2026-12-17T12:56-05:00",
- "count": 26,
+ "checked": "2026-12-17T13:40-05:00",
+ "count": 25,
  "jobs": [
-  {
-   "id": "d84606e4-a792-4dd6-aa39-8dd6a83bbfc3",
-   "t": "Client Services Coordinator",
-   "req": "CLIEN003480",
-   "ft": true,
-   "cat": "Administrative",
-   "d": "2026-12-09",
-   "loc": [
-    [
-     "Toronto",
-     "ON",
-     43.643,
-     -79.386
-    ],
-    [
-     "Mississauga",
-     "ON",
-     43.709,
-     -79.655
-    ],
-    [
-     "Cambridge",
-     "ON",
-     43.34,
-     -80.284
-    ],
-    [
-     "Kitchener",
-     "ON",
-     43.443,
-     -80.415
-    ],
-    [
-     "Woodstock",
-     "ON",
-     43.13,
-     -80.757
-    ],
-    [
-     "Brampton",
-     "ON",
-     43.714,
-     -79.646
-    ]
-   ],
-   "b": "The Client Service Coordinator, under the direction of the Area Director or Designate, handles client care and service inquiries, schedules Field employees and vendors, maintains scheduling information and data as required."
-  },
   {
    "id": "4ce0dd69-835a-4a5c-b871-f6f7003e7c01",
    "t": "Travel Nurse - Mental Health LPN",
