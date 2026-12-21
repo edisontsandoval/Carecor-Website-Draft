@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-21T16:51-05:00",
- "count": 26,
+ "checked": "2026-12-21T18:38-05:00",
+ "count": 25,
  "jobs": [
   {
    "id": "0d96f8ea-3180-4f0c-ba73-5b2483d5fb4c",
@@ -191,23 +191,6 @@
      "ON",
      44.749,
      -79.889
-    ]
-   ],
-   "b": "Carecor Health Services is a leading healthcare staffing and patient care solutions provider committed to connecting skilled healthcare professionals with hospitals, long-term care homes, community agencies, and healthcare organizations across Canada. For over 35 years, Carecor has been dedicated to delivering exceptional patient care while creating rewarding career opportunities for healthcare professionals.\n\nWe are"
-  },
-  {
-   "id": "3a6614da-8e67-454f-a976-0068bf3866ab",
-   "t": "Community Nurse",
-   "req": "COMMU003429",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-20",
-   "loc": [
-    [
-     "Orillia",
-     "ON",
-     44.609,
-     -79.421
     ]
    ],
    "b": "Carecor Health Services is a leading healthcare staffing and patient care solutions provider committed to connecting skilled healthcare professionals with hospitals, long-term care homes, community agencies, and healthcare organizations across Canada. For over 35 years, Carecor has been dedicated to delivering exceptional patient care while creating rewarding career opportunities for healthcare professionals.\n\nWe are"
